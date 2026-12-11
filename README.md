@@ -223,3 +223,6 @@ dependências em `requirements.txt` já instaladas no `.venv` do projeto.
 - `test_l2.py` / `test_tpfix.py` — regressões do maximizer/limiter
   (o `peak_limit` opera no envelope 4× oversampled — picos intersample reais)
 
+## Privacidade
+
+Nada do que crias é enviado para servidores: os dados ficam no teu browser. Política de privacidade: <https://dferreiramarques.github.io/masteringapp/privacy.html>

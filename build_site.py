@@ -30,6 +30,8 @@ def main():
 
     (OUT / "help.html").write_text(
         (static / "help.html").read_text(encoding="utf-8"), encoding="utf-8")
+    (OUT / "privacy.html").write_text(
+        (static / "privacy.html").read_text(encoding="utf-8"), encoding="utf-8")
     (OUT / "app" / "index.html").write_text(
         (static / "index.html").read_text(encoding="utf-8"), encoding="utf-8")
 
